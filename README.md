@@ -1,6 +1,6 @@
 # Key-Value Database
 
-A simple key-value database built from scratch in C.
+A simple key-value database built from scratch in C++.
 
 ## Overview
 
